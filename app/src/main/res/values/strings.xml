@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bot Kontrol HP</string>
+    <string name="accessibility_description">Mengendalikan HP Raja sendiri: klik, scroll, kembali, home, membuka aplikasi, dan membaca teks layar (selain kolom kata sandi). Hanya berjalan setelah Raja mengaktifkannya sendiri di Pengaturan. Tidak mengirim data ke server mana pun, kecuali bila Raja mengaktifkan konektor model opsional dengan kuncinya sendiri.</string>
+</resources>
